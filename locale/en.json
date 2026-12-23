@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Prompt Optimizer",
+    "description": "Adds a Prompt optimizer entry to the left sidebar and bundles the complete linshenkx/prompt-optimizer v2.19.2 workspace: user and system prompts, context, image, video, arena, templates, variables, favorites, history, and model connections. The plugin starts the workspace on a loopback address automatically (default 127.0.0.1:8081). Choose Open in DSH to use the full app in the built-in browser on the right, or open it in your system browser or a new window. On first use, paste an API key in the workspace's Quick start card or configure a model in Model connections; optimization requests go directly from your browser to the model provider you choose. API keys, history, and templates stay in this browser's local storage and never pass through the plugin author's server. DSH's built-in browser and your system browser keep separate local data. If the built-in browser is unavailable, use the system browser instead. Disabling the plugin stops a local server it started but does not erase local browser data."
+  }
+}

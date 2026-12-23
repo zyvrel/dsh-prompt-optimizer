@@ -1,0 +1,1 @@
+import{C as e}from"./AppPreviewImageGroup-WdJvb4zY-BXepsaVo.js";var t={name:`Skeleton`,common:e,self:function(e){let{heightSmall:t,heightMedium:n,heightLarge:r,borderRadius:i}=e;return{color:`#eee`,colorEnd:`#ddd`,borderRadius:i,heightSmall:t,heightMedium:n,heightLarge:r}}};export{t};

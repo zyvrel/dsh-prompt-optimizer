@@ -1,0 +1,60 @@
+{
+  "name": "@local/prompt-optimizer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Run linshenkx/prompt-optimizer inside DeepSeek Harness: a sidebar entry opens the complete Prompt Optimizer workspace in DSH's built-in browser.",
+  "license": "AGPL-3.0-only",
+  "author": "zyvrel",
+  "homepage": "https://github.com/zyvrel/dsh-prompt-optimizer#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zyvrel/dsh-prompt-optimizer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zyvrel/dsh-prompt-optimizer/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "prompt-optimizer",
+    "prompt-engineering",
+    "local-first"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg",
+    "web-dist",
+    "LICENSE",
+    "verification"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-sidebar-browser"
+      ]
+    }
+  }
+}
