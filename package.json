@@ -33,6 +33,7 @@
     "cordis.patch.yml",
     "locale/*.json",
     "README.md",
+    "NOTICE.md",
     "icon.svg",
     "web-dist",
     "LICENSE",

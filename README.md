@@ -111,7 +111,7 @@ node verification/test-host.mjs
 ## 许可证与来源
 
 - 上游应用：[linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer)，版本 v2.19.2，许可证 **AGPL-3.0-only**。随附的 `web-dist/` 是该版本构建产物；许可证见 `LICENSE`。
-- 插件封装代码以 **AGPL-3.0-only** 发布，以与随附的上游构建保持一致。Prompt Optimizer 名称与商标归其权利人所有；本插件使用原创图标，未使用上游品牌标识。
+- 插件封装代码以 **AGPL-3.0-only** 发布，以与随附的上游构建保持一致。版权与归属说明见 [`NOTICE.md`](NOTICE.md)。Prompt Optimizer 名称与商标归其权利人所有；本插件使用原创图标，未使用上游品牌标识。
 
 ## English
 
